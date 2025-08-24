@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result</title>
+    <link rel="stylesheet" href="help.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMSCRFSOBYnxaJVU3uqyNK8ib5lcFu_TEQCKeLKj16S3xhFzhs" alt="Logo" width="70" height="50">
+        </div>
+        <nav class="nav">
+            <a href="index.html">Overview</a>
+            <a href="example.html">Examples</a>
+            <a href="tour.html">Tour</a>
+            <a href="blog.html">Blog</a>
+            <a href="help.html"><b>Help</b></a>
+        </nav>
+        <a href="#" class="download-btn">Download</a>
+    </header>
+
+    <div class="container">
+        <h1>Lobe <span>Help</span></h1>
+        <p>Everything you need to know to train great machine learning<br> models with Lobe.</p>
+    </div>
+
+    <div class="again" style="align-items: center;">
+        <nav>
+          <ul>
+            <li><a href="help.html">Welcome</a></li>
+            <li><a href="label.html">Label</a></li>
+            <li><a href="train.html">Train</a></li>
+            <li class="active"><a href="result.html">Results</a></li>
+            <li><a href="play.html">Play</a></li>
+            <li><a href="export.html">Export</a></li>
+            <li><a href="Improving.html">Improving</a></li>
+            <li><a href="tip.html">Tips</a></li>
+            <li><a href="https://www.reddit.com/r/Lobe/" target="_blank">Community</a></li>
+            <li><a href="tour.html">Lobe Tour</a></li>
+            <li><a href="example.html">Examples</a></li>
+            <li><a href="index.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <main>
+          <section class="collapsible">
+            <h1 style="font-size: 15px;">What are my training results?</h1>
+            <div class="content">
+              <p>
+                Your results show you which images your model is predicting correctly and incorrectly. Correct predictions have green labels and incorrect predictions have red labels. The width of the label bar represents how confident the model was in that prediction.<br>
+                Hovering over a predicted label will show the true label you gave that image. The more correct the predictions, the better the model is performing.<br>
+                You can view and sort your images in different ways to check:
+                <ul>
+                    <li><a href="#">Whether </a> your model is successfully learning all the labels with View > All Images selected. </li>
+                    <li><a href="#">Approximately </a> how well it will work on new images with View > Test Images selected. Learn more about test images. </li>
+                    <li><a href="#">Which </a> images and labels confuse your model by selecting your individual labels in the sidebar </li>
+                  </ul>
+              </p>
+            </div>
+          </section>
+          <hr>
+
+          <section class="collapsible">
+            <h2>How do I see labels that are confused with one another?</h2>
+            <div class="content">
+              <p>
+                Select your individual labels in the sidebar to see results specific to that label. Lobe will show you which other labels are commonly confused with this one.<br>
+                Try to spot what similarities exist between the images that confuse the model and the images in the true label. For example, you may notice the same background color across the confused images and the images in your label.
+                If you notice these patterns, try to collect varying images that look like the confused image to better teach Lobe what patterns to ignore. In this example, collect more images in your selected label with varying background colors.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>How do I see images that confuse the model?</h2>
+            <div class="content">
+              <p>
+                To see where your model is most confused, look at the most confident incorrect predictions and the least confident correct predictions.
+                <ul>
+                    <li><a href="#">Select </a> View > Correct First to view your predictions sorted by most confident to least confident. Try to find any patterns where your model was very confident in its wrong prediction.</li>
+                    <li><a href="#">Select </a> View > Incorrect First to view your predictions sorted by least confident to most confident. See where your model is least confident with its correct predictions.</li>
+                  </ul>
+                  Collect more variations of images that have similar patterns to these two cases to help your model improve.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>What are test images?</h2>
+            <div class="content">
+              <p>
+                Test images are a random subset of your examples that Lobe hides from your model during training. Lobe automatically splits your examples into two parts:
+                <ul>
+                    <li><a href="#">Random </a> 80% is used to train your model.</li>
+                    <li><a href="#">Random </a> 20% is held out and used to test your model.</li>
+                  </ul>
+                  See the results on only your held out test images by selecting View > Test Images. If your overall performance on All Images is very high and your performance with Test Images is lower, your model may be memorizing your examples instead of learning to generalize to unseen images. This is often called overfitting.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+  
+          <section class="collapsible">
+            <h2>Results look good, what should I do next?</h2>
+            <div class="content">
+              <p>
+                When you are happy with the results, you should try out the model in the real world! Experiment on new images with Play, or Export the model to use in your app.
+                Try to trick your model with new images that test its limits, and add those images as examples to improve your model.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>How will my model perform in the real world?</h2>
+            <div class="content">
+              <p>
+                Look at the results on your test images to get a better sense how your model will perform on unseen data. 
+                Select View > Test Images to see the random subset of your examples that your model did not use during training.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>Can I fix labeling errors?</h2>
+            <div class="content">
+              <p>
+                Yes, you can fix labeling errors directly from results. You may find some predictions marked as incorrect because they were incorrectly labeled examples.
+                 Fix these labeling mistakes by clicking on the predicted label text box and typing or selecting the true label.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+          
+        </main>
+      </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+  const collapsibleSections = document.querySelectorAll(".collapsible");
+
+  collapsibleSections.forEach((section) => {
+    section.addEventListener("click", function () {
+      this.classList.toggle("active");
+    });
+  });
+});
+
+    </script>
+
+
+
+
+
+
+
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <div class="cta-container">
+        <h1>Train your app<br>with Lobe</h1>
+        <a href="#" class="cta-button">Download</a>
+      </div>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMSCRFSOBYnxaJVU3uqyNK8ib5lcFu_TEQCKeLKj16S3xhFzhs" alt="Logo" width="70" height="50">
+                <p>A product by Microsoft.</p>
+                <p>All rights reserved.</p>
+                <p>© Microsoft 2021</p>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> About</b></a><br>
+                <a href="#">Download</a><br>
+                <a href="#">Overview</a><br>
+                <a href="#">Examples</a><br>
+                <a href="#">Blog</a><br>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> General</b></a><br>
+                <a href="#">Notice</a><br>
+                <a href="#">License</a><br>
+                <a href="#">Press Inquiry</a><br>
+                <a href="#">Press Images</a><br>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> Resources</b></a><br>
+                <a href="#">Help</a><br>
+                <a href="#">Tour</a><br>
+                <a href="#">Contact</a><br>
+                <a href="#">Privacy</a><br>
+                </div>
+                <div class="footer-icons">
+                    <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToLaIf3gxJ8rzZhxz8av-tBXR_64pkpnehHuaW99khFVJkQKNC" alt="Chat" width="40" height="40"></a> 
+                    <a href="#"><img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRufMzL-SBwDZnbkzfLfKepVM_Lc4INCNpRK-iY87Seju8xsgA3" alt="Twitter" width="40" height="40"></a>
+                    <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKN-324bEYBS00AslITe4LucHXZoi_HMd2dWqm-BSV89F0ThIL" alt="YouTube" width="40" height="40"></a>
+                </div>
+        </div>
+    </footer>
+</body>
+</html>

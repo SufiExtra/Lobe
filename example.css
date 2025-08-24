@@ -1,0 +1,237 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #fff;
+}
+.header .nav {
+    display: flex;
+    gap: 20px;
+}
+.header .nav a {
+    color: #333;
+    text-decoration: none;
+    font-size: 16px;
+}
+.header .nav a:hover {
+    color: gray;
+}
+.header .download-btn {
+    background-color: #04ddb2;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 24px;
+}
+.header .download-btn:hover {
+    transition: .2s ease-in-out;
+}
+.container {
+    text-align: center;
+    padding: 20px;
+}
+h1 {
+    font-size: 64px;
+    color: #333;
+    margin: 0;
+}
+h1 span {
+    color: #04ddb2;
+}
+p {
+    color: #666;
+    font-size: 26px;
+    margin-bottom: 40px;
+} 
+.card-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+    transition: transform 0.3s;
+}
+.card-video {
+    width: 100%;
+    height: auto;
+}
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #00bfa5;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+.card-content {
+    text-align: left;
+    padding: 20px;
+}
+.card-title {
+    font-size: 1.5rem;
+    color: #333;
+    margin: 0 0 10px 0;
+}
+.card-description {
+    color: #666;
+    font-size: 1rem;
+    margin: 0;
+}
+.cta-container {
+    padding: 20px;
+    text-align: center;
+}
+h1 {
+    font-size: 64px;
+    color: #333;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.cta-button {
+    display: inline-block;
+    background-color: #04ddb2;
+    color: #fff;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+.cta-button:hover {
+    background-color: #009688;
+}
+.footer {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    border-top: 1px solid #e7e7e7;
+}
+.footer-content {
+    display: flex;
+    justify-content:space-around;
+    width: 80%;
+}
+.footer-section {
+    display: flex;
+    flex-direction: column;
+    font-size: 18px;
+}
+.footer-section p{
+    margin: 9px 0;
+    font-size: 18px;
+    color: gray;
+    text-decoration: none;
+}
+.footer-section a {
+    margin: 2px 0;
+    color: gray;
+    text-decoration: none;
+}
+.footer-icons a {
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 24px;
+}
+
+@media (max-width: 1200px) {
+.header {
+    flex-direction: column;
+    padding: 20px;
+}
+.header .nav {
+    flex-direction: column;
+    gap: 10px;
+}
+.header .download-btn {
+    margin-top: 20px;
+}
+.footer-content {
+    flex-direction: column;
+    align-items: center;
+}
+.footer-section {
+    align-items: center;
+    margin-bottom: 20px;
+}
+}
+
+@media (max-width: 768px) {
+.header {
+    padding: 10px 20px;
+}
+.header .nav {
+    gap: 5px;
+}
+.header .download-btn {
+    padding: 10px 15px;
+}
+.container {
+    padding: 10px;
+}
+h1 {
+    font-size: 48px;
+}
+p {
+        font-size: 20px;
+}
+.card-title {
+    font-size: 1.2rem;
+}
+.card-description {
+    font-size: 0.9rem;
+}
+.cta-button {
+    padding: 10px 20px;
+    font-size: 1rem;
+}
+.footer-content {
+    width: 100%;
+    padding: 0 20px;
+}
+}
+
+@media (max-width: 480px) {
+.header {
+    padding: 10px;
+}
+.header .nav {
+    display: none;
+}
+.header .download-btn {
+    padding: 8px 12px;
+}
+.container {
+    padding: 10px;
+}
+h1 {
+    font-size: 36px;
+}
+p {
+    font-size: 18px;
+}
+.card-title {
+    font-size: 1rem;
+}
+.card-description {
+    font-size: 0.8rem;
+}
+.cta-button {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+}
+}

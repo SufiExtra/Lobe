@@ -1,0 +1,190 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #fff;
+}
+.header .nav {
+    display: flex;
+    gap: 20px;
+}
+.header .nav a {
+    color: #333;
+    text-decoration: none;
+    font-size: 16px;
+}
+.header .nav a:hover {
+    color: gray;
+}
+.header .download-btn {
+    background-color: #04ddb2;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 24px;
+}
+.header .download-btn:hover {
+    transition: .2s ease-in-out;
+}
+.container {
+    text-align: center;
+    padding: 20px;
+}
+h1 {
+    font-size: 64px;
+    color: #333;
+    margin: 0;
+}
+h1 span {
+    color:#04ddb2;
+}
+p {
+    color: #666;
+    font-size: 26px;
+    margin-bottom: 40px;
+}
+.card-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    width: 500px;
+    height: 500px;
+    box-shadow: #333;
+}
+
+.card-image img {
+    width: 100%;
+    height: auto;
+}
+
+.card-content {
+    align-items: center;
+    padding: 20px;
+    text-align: left;
+}
+
+.card-content h3 {
+    margin: 0;
+    font-size: 1.2em;
+}
+
+.card-content p {
+    margin: 10px 0;
+    font-size: 16px;
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+.cta-container {
+    padding: 20px;
+    text-align: center;
+}
+h1 {
+    font-size: 64px;
+    color: #333;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.cta-button {
+    display: inline-block;
+    background-color: #04ddb2;
+    color: #fff;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+.cta-button:hover {
+    background-color: #009688;
+}
+.footer {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    border-top: 1px solid #e7e7e7;
+}
+.footer-content {
+    display: flex;
+    justify-content:space-around;
+    width: 80%;
+}
+.footer-section {
+    display: flex;
+    flex-direction: column;
+    font-size: 18px;
+}
+.footer-section p{
+    margin: 9px 0;
+    color: gray;
+    font-size: 18px;
+    text-decoration: none;
+}
+.footer-section a {
+    margin: 2px 0;
+    color: gray;
+    text-decoration: none;
+}
+.footer-icons a {
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 24px;
+}
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+    .header .nav {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+        margin-top: 10px;
+    }
+    .header .download-btn {
+        margin-top: 10px;
+        width: 100%;
+        text-align: center;
+    }
+    .container {
+        padding: 10px;
+    }
+    h1 {
+        font-size: 48px;
+    }
+    p {
+        font-size: 20px;
+    }
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    .footer-section {
+        align-items: center;
+        margin-bottom: 20px;
+    }
+}

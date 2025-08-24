@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Improving</title>
+    <link rel="stylesheet" href="help.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMSCRFSOBYnxaJVU3uqyNK8ib5lcFu_TEQCKeLKj16S3xhFzhs" alt="Logo" width="70" height="50">
+        </div>
+        <nav class="nav">
+            <a href="index.html">Overview</a>
+            <a href="example.html">Examples</a>
+            <a href="tour.html">Tour</a>
+            <a href="blog.html">Blog</a>
+            <a href="help.html"><b>Help</b></a>
+        </nav>
+        <a href="#" class="download-btn">Download</a>
+    </header>
+
+    <div class="container">
+        <h1>Lobe <span>Help</span></h1>
+        <p>Everything you need to know to train great machine learning<br> models with Lobe.</p>
+    </div>
+
+    <div class="again" style="align-items: center;">
+        <nav>
+          <ul>
+            <li><a href="help.html">Welcome</a></li>
+            <li><a href="label.html">Label</a></li>
+            <li><a href="train.html">Train</a></li>
+            <li><a href="result.html">Results</a></li>
+            <li><a href="play.html">Play</a></li>
+            <li><a href="export.html">Export</a></li>
+            <li class="active"><a href="Improving.html">Improving</a></li>
+            <li><a href="tip.html">Tips</a></li>
+            <li><a href="https://www.reddit.com/r/Lobe/" target="_blank">Community</a></li>
+            <li><a href="tour.html">Lobe Tour</a></li>
+            <li><a href="example.html">Examples</a></li>
+            <li><a href="index.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <main>
+          <section class="collapsible">
+            <h1 style="font-size: 15px;">How can I improve my model?</h1>
+            <div class="content">
+              <p>
+                Your examples are your model’s source of truth about the world. Here are some best practices for building successful projects:
+                <ul>
+                    <li><a href="#">Understand </a> your problem - start simple, expand over time. Break your scenario down into smaller experiments to prototype and then expand over time. </li>
+                    <li><a href="#">Lobe </a> only learns from the examples you import. Try to collect examples that cover the different types of images your model will see and make predictions on in the future. </li>
+                    <li><a href="#">More </a> images always help - new and unique images are better. The more unique and different the images are, the better your model will learn to generalize. </li>
+                    <li><a href="#">If </a> you can’t classify the label from looking at an image, it will also be difficult for Lobe. Make the image content as large and relevant to your label as possible. </li>
+                  </ul>
+              </p>
+            </div>
+          </section>
+          <hr>
+
+          <section class="collapsible">
+            <h2>Why is Lobe not predicting well on new images in Use?</h2>
+            <div class="content">
+              <p>
+                Compare the images in Use with the images in your examples:
+                <ul>
+                    <li><a href="#">Your model </a> may have memorized your examples instead of learning to generalize to new images. This is commonly called overfitting. Check Results to see if your model is overfitting.</li>
+                    <li><a href="#">These </a> new images are not represented by your examples. Try to play with edge cases and ‘trick’ Lobe as much as possible. Make sure your examples contain all these new variations and conditions seen from Use. You can add new images as examples directly from Use so that Lobe can continually improve.</li>
+                  </ul>
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>Why is there always a prediction even when nothing is in the image?</h2>
+            <div class="content">
+              <p>
+                Lobe will always predict one of your labels even if your image does not contain any related content. If you expect your model to see these types of images, create a ‘None’ label and add variations of these images as examples. You can use this ‘None’ label as a placeholder when waiting for relevant predictions.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>Why are small objects not working?</h2>
+            <div class="content">
+              <p>
+                The smaller the object is you are trying to classify, the harder it will be for the model to predict. If you can, set up your camera to be closer or zoom in to the object you need to classify. You could alternatively square crop the portion of the image that contains the object you want to classify.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+  
+          <section class="collapsible">
+            <h2>How do I make my model work with multiple objects in my images?</h2>
+            <div class="content">
+              <p>
+                Your model may have a harder time learning with many objects in your images. You should:
+                <ul>
+                    <li><a href="#">Make </a> your subject as large and centered as possible in your images. The larger the surface area of your image with content related to your label, the better your model will perform.</li>
+                    <li><a href="#">Collect </a> more variations of images with multiple objects so that your model can learn to distinguish the objects unrelated to your label. </li>
+                  </ul>
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>Why is Lobe predicting one of my labels more often than others?</h2>
+            <div class="content">
+              <p>
+                If you have many more images in one of your labels, Lobe may predict this label more frequently than others. Balance your examples by making sure labels have an equal number of images.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>How can I create a new version or keep track of progress?</h2>
+            <div class="content">
+              <p>
+                Duplicate your project through Project > Duplicate. This will make a new copy of your examples and any training. Experiment with different images or model types on duplicated projects without worrying about losing your original project.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+  
+          <section class="collapsible">
+            <h2>Why are tall or wide images not performing well?</h2>
+            <div class="content">
+              <p>
+                Try to keep your content center frame. Lobe takes the center square crop of every image for training. Important parts of your image may be cropped out and not seen by your model.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+          
+          <section class="collapsible">
+            <h2>How can I make sure my model is not biased towards different groups?</h2>
+            <div class="content">
+              <p>
+                Examine your examples for potential biases, such as under-representation of minorities or any other images that may have been excluded during collection.
+                 Because your examples are the ground truth, Lobe will tend to learn any biases present from your images.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>How do I make my model work better under different conditions?</h2>
+            <div class="content">
+              <p>
+                Collect more images in the different conditions that you expect to see in the real world. 
+                Your model may not perform well in situations it hasn’t seen in your examples, such as images at night or in different seasons and weather conditions. If you are unable to collect image variations, try to synthetically make them in an image editing tool like Photoshop
+              </p>
+            </div>
+          </section>
+
+          <hr>
+        </main>
+      </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+  const collapsibleSections = document.querySelectorAll(".collapsible");
+
+  collapsibleSections.forEach((section) => {
+    section.addEventListener("click", function () {
+      this.classList.toggle("active");
+    });
+  });
+});
+
+    </script>
+
+
+
+
+
+
+
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <div class="cta-container">
+        <h1>Train your app<br>with Lobe</h1>
+        <a href="#" class="cta-button">Download</a>
+      </div>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMSCRFSOBYnxaJVU3uqyNK8ib5lcFu_TEQCKeLKj16S3xhFzhs" alt="Logo" width="70" height="50">
+                <p>A product by Microsoft.</p>
+                <p>All rights reserved.</p>
+                <p>© Microsoft 2021</p>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> About</b></a><br>
+                <a href="#">Download</a><br>
+                <a href="#">Overview</a><br>
+                <a href="#">Examples</a><br>
+                <a href="#">Blog</a><br>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> General</b></a><br>
+                <a href="#">Notice</a><br>
+                <a href="#">License</a><br>
+                <a href="#">Press Inquiry</a><br>
+                <a href="#">Press Images</a><br>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> Resources</b></a><br>
+                <a href="#">Help</a><br>
+                <a href="#">Tour</a><br>
+                <a href="#">Contact</a><br>
+                <a href="#">Privacy</a><br>
+                </div>
+                <div class="footer-icons">
+                    <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToLaIf3gxJ8rzZhxz8av-tBXR_64pkpnehHuaW99khFVJkQKNC" alt="Chat" width="40" height="40"></a> 
+                    <a href="#"><img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRufMzL-SBwDZnbkzfLfKepVM_Lc4INCNpRK-iY87Seju8xsgA3" alt="Twitter" width="40" height="40"></a>
+                    <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKN-324bEYBS00AslITe4LucHXZoi_HMd2dWqm-BSV89F0ThIL" alt="YouTube" width="40" height="40"></a>
+                </div>
+        </div>
+    </footer>
+</body>
+</html>

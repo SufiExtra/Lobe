@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Export</title>
+    <link rel="stylesheet" href="help.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMSCRFSOBYnxaJVU3uqyNK8ib5lcFu_TEQCKeLKj16S3xhFzhs" alt="Logo" width="70" height="50">
+        </div>
+        <nav class="nav">
+            <a href="index.html">Overview</a>
+            <a href="example.html">Examples</a>
+            <a href="tour.html">Tour</a>
+            <a href="blog.html">Blog</a>
+            <a href="help.html"><b>Help</b></a>
+        </nav>
+        <a href="#" class="download-btn">Download</a>
+    </header>
+
+    <div class="container">
+        <h1>Lobe <span>Help</span></h1>
+        <p>Everything you need to know to train great machine learning<br> models with Lobe.</p>
+    </div>
+
+    <div class="again" style="align-items: center;">
+        <nav>
+          <ul>
+            <li><a href="help.html">Welcome</a></li>
+            <li><a href="label.html">Label</a></li>
+            <li><a href="train.html">Train</a></li>
+            <li><a href="result.html">Results</a></li>
+            <li><a href="play.html">Play</a></li>
+            <li class="active" ><a href="export.html">Export</a></li>
+            <li><a href="Improving.html">Improving</a></li>
+            <li><a href="tip.html">Tips</a></li>
+            <li><a href="https://www.reddit.com/r/Lobe/" target="_blank">Community</a></li>
+            <li><a href="tour.html">Lobe Tour</a></li>
+            <li><a href="example.html">Examples</a></li>
+            <li><a href="index.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <main>
+          <section class="collapsible">
+            <h1 style="font-size: 15px;">How do I use my model?</h1>
+            <div class="content">
+              <p>
+                Your model is a collection of files that other programs can load to run predictions. These files store both the structure of your model and the weights that are a result of training.<br>
+                You can directly upload your model to Power Platform to use in Power Apps or Power Automate. You can also use the model files locally in your own app or in most major cloud platforms to create an API. Lobe also hosts your model as a local API to help kickstart your app development.
+              </p>
+            </div>
+          </section>
+          <hr>
+
+          <section class="collapsible">
+            <h2>Which export option should I choose?</h2>
+            <div class="content">
+              <p>
+                Lobe provides a few workflows for using models: no-code apps on Microsoft’s Power Platform, calling a local API, adapting starter projects, or working with model files directly.<br>
+                No-code apps with Microsoft’s Power Platform<br>
+                If you want to quickly build an app or automation flow without needing to write code, export your model to AI Builder in the Power Platform for use in Power Apps or Power Automate flows. You can connect your model in your app or flow to other external services, including many Microsoft integrations, for easily creating complex end-to-end apps for you or your organization.<br>
+                Integrate with an external app<br>
+                If you are using Lobe with another app, check if it can call an API to get predictions over a network or if it can load and run model files directly.<br>
+                Using an API for predictions<br>
+                If your desired app can make POST requests, process JSON, and base64 encode images, you can build a network request to get predictions from your model.<br>
+                If the app is running locally on the same machine or network as Lobe, such as Origami Studio, you can use the Lobe Connect local API without additional configuration. Lobe must be running with your project open for the Lobe Connect local API to function.<br>
+                If your desired app is running in a different environment than Lobe, or you wish to have predictions without the Lobe app open, see the 'Create an API for flexibility' section below for hosting your model as an external API.<br>
+                Loading model files directly<br>
+                If your desired app can load and run external models, select the appropriate Model File export option for your app.<br>
+                If Lobe doesn’t support that export yet, such as TensorRT or OpenVINO, look for officially supported converters supplied by the desired format. Most of the time a converter will exist from ONNX or TensorFlow model files into the end format. If you are running into difficulties for a particular model, please check out our subreddit community or use File > Report Issue for support.<br>
+                See Where can I use my model? for more information on the model file exports.<br>
+                Create an API for flexibility<br>
+                Creating a REST API is one of the most versatile ways to hook up apps to use your model. You can call your model as a service from other products, deploy to a variety of cloud providers, or even run on your own computer or edge device like a Raspberry Pi.<br>
+                To prototype or experiment with using an API, check out Lobe Connect. To set one up yourself to run in any location, check out REST Server for an example using Python and Flask with deployment instructions to Azure App Service.<br>
+                To create an API using a Node server such as Express, use the TensorFlow.js export option and see the example code in the export package for loading and running the model on an image.<br>
+                Use or customize a starter project<br>
+                If you want to do predictions in the browser, check out the Web Sample starter project that uses TensorFlow.js without needing a backend server. We recommend using the Speed model from File > Project Settings for faster load times and prediction speed at the expense of potentially lower accuracy when running TensorFlow.js in the browser.<br>
+                If you want to run your model in a mobile setting, see iOS App for a sample using CoreML for iPhone or iPad apps. Similarly, see Android App for a sample using TensorFlow Lite to run on an Android device. For mobile apps, we recommend using the Speed model from File > Project Settings for faster load times and prediction speed at the expense of potentially lower accuracy.<br>
+                Classifying images on your computer<br>
+                You can export your model as TensorFlow and use the Image Tools desktop app to run your model on a folder of images or a spreadsheet of image URLs.<br>
+                Write an app from scratch<br>
+                If you have more experience as a developer, you can export model files directly and use their underlying frameworks such as TensorFlow, CoreML, or ONNX.<br>
+                Where applicable, we recommend using our libraries in Python and .NET for working with Lobe exports as they provide useful helper functions for loading and processing data, as well as formatting return values and even working with the local API for quickly prototyping.<br>
+                See Where can I use my model? for more information on the model file export options.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>Where can I use my model?</h2>
+            <div class="content">
+              <p>
+                We are continually expanding the ways you can use your model. Current recommendations:<br>
+                No-code apps with Microsoft’s Power Platform<br>
+                Export your model to Power Platform for use in no-code app development with Power Apps and Power Automate, and to connect with many other Microsoft or external services. Use the Speed model from File > Project Settings if you need fast inference speed or if want to use solutions with Application Lifecycle Management (ALM).<br>
+                Local Python app or hosted on Azure, Google Cloud, or AWS<br>
+                Export your model as TensorFlow. TensorFlow’s SavedModel is a standard format used in Python applications running TensorFlow 1.x or 2.x, and can be deployed in TensorFlow web services to run inference on the cloud as an API. See our Python SDK for an example running the TensorFlow export.<br>
+                Apple iOS<br>
+                Export your model as Core ML to develop iOS, iPad, and Mac apps. Use the Speed model from File > Project Settings if you need low latency and a smaller memory footprint on iOS.<br>
+                Android or Raspberry Pi<br>
+                Export your model as TensorFlow Lite to be used for mobile and IoT applications. Use the Speed model from File > Project Settings if you need low latency and a smaller memory footprint on the edge.<br>
+                ONNX<br>
+                Export your model as ONNX for cross-compatible applications, including edge devices and .NET applications.<br>
+                Web Applications<br>
+                Export your model as TensorFlow.js for browser-based JavaScript or server-side Node applications. Use the Speed model from File > Project Settings if you need low latency and a smaller memory footprint in the browser.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>What is Power Platform?</h2>
+            <div class="content">
+              <p>
+                Power Platform is Microsoft’s no-code/low-code platform for building applications and automation flows for your business. Use your model trained in Lobe with Power Apps and Power Automate to add intelligence to your business solutions.
+                <br>Learn more about Power Platform here.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+  
+          <section class="collapsible">
+            <h2>How do I export my model to Power Platform?</h2>
+            <div class="content">
+              <p>
+                Once you’ve uploaded your model to Power Platform, you can view your model in your environment. Then you can use your model in Power Apps and Power Automate.
+                <br>Learn more about Power Platform here.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>Can I see example code?</h2>
+            <div class="content">
+              <p>
+                When you export a model, the exported folder contains example code to use your model:
+                <ul>
+                    <li><a href="#">example/ </a> irectory: Lobe provides an example with a readme on how to load and run your model in the chosen export format. </li>
+                    <li><a href="#">signature.json </a> file: the signature contains information about your model that your app will generally have to provide when loading the model. This includes details about the exposed inputs and outputs, their data types and shapes, and the labels corresponding to predicted confidence outputs. </li>
+                  </ul>
+                See the example/ directory for code on how to load and use the signature.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>Can I see some starter projects?</h2>
+            <div class="content">
+              <p>
+                Lobe provides example projects on GitHub to help you get started.<br>
+                iOS<br>
+                A sample iOS application running the exported Core ML model: https://github.com/lobe/iOS-bootstrap <br>
+                Android<br>
+                A sample Android application running the exported TensorFlow Lite model: https://github.com/lobe/android-bootstrap<br>
+                Web<br>
+                An example React web application that runs predictions on images from your webcam in the browser: https://github.com/lobe/web-bootstrap<br>
+                An example Flask server that runs your model as an API service: https://github.com/lobe/flask-server<br>
+                .NET<br>
+                A .NET library and example command line app to run predictions on images from your computer: https://github.com/lobe/lobe.net<br>
+                Raspberry Pi<br>
+                An example Python application that runs predictions on a Raspberry Pi: https://github.com/microsoft/trashclassifier<br>
+              </p>
+            </div>
+          </section>
+
+          <hr>
+  
+          <section class="collapsible">
+            <h2>What is Lobe Connect?</h2>
+            <div class="content">
+              <p>
+                Lobe Connect is a local API to call your model via a REST endpoint. We recommend using Lobe Connect to prototype development with a REST service, connect to apps and tools locally, or run your model on devices connected to your same local network.
+                You need to have Lobe running with your project open for Lobe Connect to enable your local API.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>Does Lobe have an SDK?</h2>
+            <div class="content">
+              <p>
+                Yes! Lobe provides a Python SDK and .NET SDK to run the exported models.
+              </p>
+            </div>
+          </section>
+          
+        </main>
+      </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+  const collapsibleSections = document.querySelectorAll(".collapsible");
+
+  collapsibleSections.forEach((section) => {
+    section.addEventListener("click", function () {
+      this.classList.toggle("active");
+    });
+  });
+});
+
+    </script>
+
+
+
+
+
+
+
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <div class="cta-container">
+        <h1>Train your app<br>with Lobe</h1>
+        <a href="#" class="cta-button">Download</a>
+      </div>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMSCRFSOBYnxaJVU3uqyNK8ib5lcFu_TEQCKeLKj16S3xhFzhs" alt="Logo" width="70" height="50">
+                <p>A product by Microsoft.</p>
+                <p>All rights reserved.</p>
+                <p>© Microsoft 2021</p>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> About</b></a><br>
+                <a href="#">Download</a><br>
+                <a href="#">Overview</a><br>
+                <a href="#">Examples</a><br>
+                <a href="#">Blog</a><br>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> General</b></a><br>
+                <a href="#">Notice</a><br>
+                <a href="#">License</a><br>
+                <a href="#">Press Inquiry</a><br>
+                <a href="#">Press Images</a><br>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> Resources</b></a><br>
+                <a href="#">Help</a><br>
+                <a href="#">Tour</a><br>
+                <a href="#">Contact</a><br>
+                <a href="#">Privacy</a><br>
+                </div>
+                <div class="footer-icons">
+                    <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToLaIf3gxJ8rzZhxz8av-tBXR_64pkpnehHuaW99khFVJkQKNC" alt="Chat" width="40" height="40"></a> 
+                    <a href="#"><img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRufMzL-SBwDZnbkzfLfKepVM_Lc4INCNpRK-iY87Seju8xsgA3" alt="Twitter" width="40" height="40"></a>
+                    <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKN-324bEYBS00AslITe4LucHXZoi_HMd2dWqm-BSV89F0ThIL" alt="YouTube" width="40" height="40"></a>
+                </div>
+        </div>
+    </footer>
+</body>
+</html>

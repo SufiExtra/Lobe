@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Label</title>
+    <link rel="stylesheet" href="help.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMSCRFSOBYnxaJVU3uqyNK8ib5lcFu_TEQCKeLKj16S3xhFzhs" alt="Logo" width="70" height="50">
+        </div>
+        <nav class="nav">
+            <a href="index.html">Overview</a>
+            <a href="example.html">Examples</a>
+            <a href="tour.html">Tour</a>
+            <a href="blog.html">Blog</a>
+            <a href="help.html"><b>Help</b></a>
+        </nav>
+        <a href="#" class="download-btn">Download</a>
+    </header>
+
+    <div class="container">
+        <h1>Lobe <span>Help</span></h1>
+        <p>Everything you need to know to train great machine learning<br> models with Lobe.</p>
+    </div>
+
+    <div class="again" style="align-items: center;">
+        <nav>
+          <ul>
+            <li><a href="help.html">Welcome</a></li>
+            <li class="active" ><a href="label.html">Label</a></li>
+            <li><a href="train.html">Train</a></li>
+            <li><a href="result.html">Results</a></li>
+            <li><a href="play.html">Play</a></li>
+            <li><a href="export.html">Export</a></li>
+            <li><a href="Improving.html">Improving</a></li>
+            <li><a href="tip.html">Tips</a></li>
+            <li><a href="https://www.reddit.com/r/Lobe/" target="_blank">Community</a></li>
+            <li><a href="tour.html">Lobe Tour</a></li>
+            <li><a href="example.html">Examples</a></li>
+            <li><a href="index.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <main>
+          <section class="collapsible">
+            <h1 style="font-size: 15px;">What is labeling?</h1>
+            <div class="content">
+              <p>
+                Labeling is assigning categories to your images to create <b>examples</b> that teach Lobe.
+                These examples are commonly known as a dataset. From this <b>dataset </b>, Lobe will learn to automatically predict a label for a given image.
+              </p>
+            </div>
+          </section>
+          <hr>
+
+          <section class="collapsible">
+            <h2>How do I create a dataset?</h2>
+            <div class="content">
+              <p>
+                <b>Import and label your images in Lobe.</b><br>
+                Images - import common image files directly from your computer. Lobe supports JPEG, PNG, BMP, and WebP formats.<br>
+                Camera - use any connected camera source to capture images directly in Lobe. You can optionally provide a label for these images. Hold down the camera button to capture a burst of images.<br>
+                <b>Import an existing dataset.</b><br>
+                Folders - import existing labeled images by using folder names as the labels.<br>
+                You can create new labels or edit existing ones by using the text box in the bottom corner of each image.<br>
+                <i>Note</i><br>
+                The max image size Lobe can process is 178,956,970 pixels. For a square image, that is about 13,300 x 13,300 pixels. 
+                We recommend staying lower-resolution for faster processing because Lobe will resize and crop your image to a 224 x 224 square.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>What types of images should I collect?</h2>
+            <div class="content">
+              <p>
+                <b>Collect images that you expect to see in the real world.</b><br>
+                Lobe can only learn the patterns that exist in the images you provide as examples. Collect images from the same source you expect to use with your exported model.<br>
+                <b>Capture as many variations as possible.</b><br>
+                Try to capture all the variations that naturally occur by collecting images in different conditions. Try different backgrounds, lighting, orientations, or zoom. 
+                This helps Lobe learn what parts of the image are useful for making predictions and what is noise.<br>
+                <b>Make sure your content is visible in the center square of the image.</b><br>
+                While training your model, Lobe crops the center square of your images.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>What labels should I use?</h2>
+            <div class="content">
+              <p>
+                <b>Label for each desired prediction.</b><br>
+                Create a label for each category you want the model to predict.<br>
+                <b>Catch-all label.</b><br>
+                Lobe will always predict one of your supplied labels for each image. 
+                If you expect the model to see images that don’t belong to any of your desired labels, create a 'None' label as a catch-all bucket to show unrelated images.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+  
+          <section class="collapsible">
+            <h2>How many images should I have?</h2>
+            <div class="content">
+              <p>
+                Gather as many different images as you can.<br>
+                A rough guideline is 100-1,000 images per label for smaller problems. To quickly get started with your project, Lobe has a minimum requirement of 5 images per label.<br>
+                Have roughly equal number of images per label.<br>
+                Balance the number of images between each label. If imbalanced, Lobe will be biased to predict the labels with more images and ignore the labels with fewer images.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>Can I use videos?</h2>
+            <div class="content">
+              <p>
+                You cannot use videos directly with Lobe, but it is a great way to collect many images. Turn your video into frames and select the best and highest variety of images for your problem<br>
+                You can use a tool like SnapMotion, VLC, Free Video to JPG Converter, or VirtualDub.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>Can I connect external cameras?</h2>
+            <div class="content">
+              <p>
+                Yes! Lobe will use the default camera connected to your computer as the primary source. To switch cameras, use the source selector in the Label or Use views.<br>
+                If you do not see an image from the camera, make sure the selected camera is connected to your computer and functional, and the Lobe app has permissions to use cameras.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+  
+          <section class="collapsible">
+            <h2>How do I speed up labeling?</h2>
+            <div class="content">
+              <p>
+                <ul>
+                    <li><a href="#">Use </a> shift + click or cmd/ctrl + click to multi-select many images and label them at the same time.</li>
+                    <li><a href="#">Capture </a> a burst of labeled images from the webcam.</li>
+                    <li><a href="#">Use </a> folder names as labels to import existing datasets.</li>
+                    <li><a href="#">Use </a> your arrow keys to move the image selection and label entirely with your keyboard.</li>
+                  </ul>
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>How do I import images from a CSV?</h2>
+            <div class="content">
+              <p>
+                You can’t use CSVs directly with Lobe. However, we built an external desktop app and Python command line tool to both download images and run your exported model on a CSV of image URLs.
+                <br>Learn more on our GitHub.
+              </p>
+            </div>
+          </section>
+
+        </main>
+      </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+  const collapsibleSections = document.querySelectorAll(".collapsible");
+
+  collapsibleSections.forEach((section) => {
+    section.addEventListener("click", function () {
+      this.classList.toggle("active");
+    });
+  });
+});
+
+    </script>
+
+
+
+
+
+
+
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <div class="cta-container">
+        <h1>Train your app<br>with Lobe</h1>
+        <a href="#" class="cta-button">Download</a>
+      </div>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMSCRFSOBYnxaJVU3uqyNK8ib5lcFu_TEQCKeLKj16S3xhFzhs" alt="Logo" width="70" height="50">
+                <p>A product by Microsoft.</p>
+                <p>All rights reserved.</p>
+                <p>© Microsoft 2021</p>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> About</b></a><br>
+                <a href="#">Download</a><br>
+                <a href="#">Overview</a><br>
+                <a href="#">Examples</a><br>
+                <a href="#">Blog</a><br>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> General</b></a><br>
+                <a href="#">Notice</a><br>
+                <a href="#">License</a><br>
+                <a href="#">Press Inquiry</a><br>
+                <a href="#">Press Images</a><br>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> Resources</b></a><br>
+                <a href="#">Help</a><br>
+                <a href="#">Tour</a><br>
+                <a href="#">Contact</a><br>
+                <a href="#">Privacy</a><br>
+                </div>
+                <div class="footer-icons">
+                    <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToLaIf3gxJ8rzZhxz8av-tBXR_64pkpnehHuaW99khFVJkQKNC" alt="Chat" width="40" height="40"></a> 
+                    <a href="#"><img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRufMzL-SBwDZnbkzfLfKepVM_Lc4INCNpRK-iY87Seju8xsgA3" alt="Twitter" width="40" height="40"></a>
+                    <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKN-324bEYBS00AslITe4LucHXZoi_HMd2dWqm-BSV89F0ThIL" alt="YouTube" width="40" height="40"></a>
+                </div>
+        </div>
+    </footer>
+</body>
+</html>

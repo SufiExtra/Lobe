@@ -1,0 +1,216 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #fff;
+}
+.header .nav {
+    display: flex;
+    gap: 20px;
+}
+.header .nav a {
+    color: #333;
+    text-decoration: none;
+    font-size: 16px;
+}
+.header .nav a:hover {
+    color: gray;
+}
+.header .download-btn {
+    background-color: #04ddb2;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 24px;
+}
+.header .download-btn:hover {
+    transition: .2s ease-in-out;
+}
+.container {
+    text-align: center;
+    padding: 20px;
+}
+h1 {
+    font-size: 64px;
+    color: #333;
+    margin: 0;
+}
+h1 span {
+    color:#04ddb2;
+}
+p {
+    color: #666;
+    font-size: 12px;
+    margin-bottom: 40px;
+}
+.main-content {
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    align-items: center;
+    line-height: 1.5;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+p {
+    font-size: 24px;
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+
+h2 {
+    font-size: 2em;
+    margin-top: 1em;
+    margin-bottom: 0.5em;
+}
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+}
+.centerr{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 800px;
+}
+.cta-container {
+    padding: 20px;
+    text-align: center;
+}
+h1 {
+    font-size: 64px;
+    color: #333;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.cta-button {
+    display: inline-block;
+    background-color: #04ddb2;
+    color: #fff;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+.cta-button:hover {
+    background-color: #009688;
+}
+.footer {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    border-top: 1px solid #e7e7e7;
+}
+.footer-content {
+    display: flex;
+    justify-content:space-around;
+    width: 80%;
+}
+.footer-section {
+    display: flex;
+    flex-direction: column;
+    font-size: 18px;
+}
+.footer-section p{
+    margin: 9px 0;
+    color: gray;
+    font-size: 18px;
+    text-decoration: none;
+}
+.footer-section a {
+    margin: 2px 0;
+    color: gray;
+    text-decoration: none;
+}
+.footer-icons a {
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 24px;
+}
+@media (max-width: 1200px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+    .header .nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .header .download-btn {
+        margin-top: 10px;
+    }
+    .main-content {
+        width: 90%;
+    }
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 48px;
+    }
+    h2 {
+        font-size: 1.5em;
+    }
+    p {
+        font-size: 16px;
+    }
+    .center, .centerr {
+        width: 80%;
+    }
+    .cta-button {
+        padding: 10px 20px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 10px;
+    }
+    .header .nav a {
+        font-size: 14px;
+    }
+    h1 {
+        font-size: 36px;
+    }
+    h2 {
+        font-size: 1.2em;
+    }
+    p {
+        font-size: 14px;
+    }
+    .center, .centerr {
+        width: 100%;
+    }
+    .cta-button {
+        padding: 8px 16px;
+        font-size: 0.9rem;
+    }
+    .footer-content {
+        width: 100%;
+    }
+}

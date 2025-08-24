@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Train</title>
+    <link rel="stylesheet" href="help.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMSCRFSOBYnxaJVU3uqyNK8ib5lcFu_TEQCKeLKj16S3xhFzhs" alt="Logo" width="70" height="50">
+        </div>
+        <nav class="nav">
+            <a href="index.html">Overview</a>
+            <a href="example.html">Examples</a>
+            <a href="tour.html">Tour</a>
+            <a href="blog.html">Blog</a>
+            <a href="help.html"><b>Help</b></a>
+        </nav>
+        <a href="#" class="download-btn">Download</a>
+    </header>
+
+    <div class="container">
+        <h1>Lobe <span>Help</span></h1>
+        <p>Everything you need to know to train great machine learning<br> models with Lobe.</p>
+    </div>
+
+    <div class="again" style="align-items: center;">
+        <nav>
+          <ul>
+            <li><a href="help.html">Welcome</a></li>
+            <li><a href="label.html">Label</a></li>
+            <li class="active"><a href="train.html">Train</a></li>
+            <li><a href="result.html">Results</a></li>
+            <li><a href="play.html">Play</a></li>
+            <li><a href="export.html">Export</a></li>
+            <li><a href="Improving.html">Improving</a></li>
+            <li><a href="tip.html">Tips</a></li>
+            <li><a href="https://www.reddit.com/r/Lobe/" target="_blank">Community</a></li>
+            <li><a href="tour.html">Lobe Tour</a></li>
+            <li><a href="example.html">Examples</a></li>
+            <li><a href="index.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <main>
+          <section class="collapsible">
+            <h1 style="font-size: 15px;">What is training?</h1>
+            <div class="content">
+              <p>
+                Training is how your model learns to predict the correct labels from your examples.
+                 You can think of your examples as a collection of flashcards. During training, your model will continually look through the flashcards and try to find similar patterns that help it guess the right answers.
+              </p>
+            </div>
+          </section>
+          <hr>
+
+          <section class="collapsible">
+            <h2>How do I start training?</h2>
+            <div class="content">
+              <p>
+                Lobe automatically starts training when your examples meet the minimum requirements. To start training, you need:
+                <ul>
+                    <li><a href="#">Imported </a> images to label as examples</li>
+                    <li><a href="#">At </a> least two labels</li>
+                    <li><a href="#">At </a> least five images per label</li>
+                  </ul>
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>How long will training take?</h2>
+            <div class="content">
+              <p>
+                Training time is quite variable and depends on how hard it is to distinguish between the labels in your examples and how many examples you have. It can take anywhere from minutes to hours, and sometimes days for very large problems.<br>
+                You can hover over the training progress to see a time estimate. This training time estimate is updated every few seconds based on your progress and computer’s current processing speed. You may see it fluctuate if you are performing other tasks on your computer as available CPU and memory change.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>How do I train for longer?</h2>
+            <div class="content">
+              <p>
+                When training has completed, you can optimize your model by selecting File > Optimize Model. Optimizing a model performs additional training and can take much longer to complete, but will generally help find a better version of your model.<br>
+                While optimizing, Lobe will keep training for as long as your model is improving and does not have a set end-time.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+  
+          <section class="collapsible">
+            <h2>Can I change my model architecture?</h2>
+            <div class="content">
+              <p>
+                Lobe automatically picks the best model architecture for your problem; no setup or configuration needed. Project Settings (File > Project Settings) lets you switch your project between two modes:
+                <ul>
+                    <li><a href="#">Accuracy: </a> a larger model that will generally achieve higher accuracy on harder problems, but will have longer prediction times and use more memory.</li>
+                    <li><a href="#">Speed </a> a smaller model that will have faster prediction speed and smaller memory usage, but may have lower accuracy.
+                         This model can also be optimized for edge devices such as mobile phones or the Raspberry Pi.</li>
+                  </ul>
+                Changing your project will reset any training completed so far and automatically train a new model.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>What models are used?</h2>
+            <div class="content">
+              <p>
+                Lobe uses two popular models for image classification:
+                <ul>
+                    <li><a href="#">Accuracy: </a> ResNet-50 V2</li>
+                    <li><a href="#">Speed </a>MobileNetV2</li>
+                  </ul>
+                  Both models utilize transfer learning with pretrained weights from the ImageNet dataset. Transfer learning lets you train better models with less data and gives a better starting point for training on larger data.
+              </p>
+            </div>
+          </section>
+
+          <hr>
+
+          <section class="collapsible">
+            <h2>Is Lobe performing data augmentation?</h2>
+            <div class="content">
+              <p>
+                When loading images for training, Lobe will crop to the center square and scale your image. Lobe will automatically create small variations of your images to reflect the noisiness of real-world data. During training, Lobe will make five variations of your images with randomly varied:
+                <ul>
+                    <li><a href="#">Brightness</a></li>
+                    <li><a href="#">Contrast</a></li>
+                    <li><a href="#">Saturation</a></li>
+                    <li><a href="#">Hue</a></li>
+                    <li><a href="#">Rotation</a></li>
+                    <li><a href="#">Zoom</a></li>
+                    <li><a href="#">JPEG encoding noise</a></li>
+                  </ul>
+              </p>
+            </div>
+          </section>
+        </main>
+      </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+  const collapsibleSections = document.querySelectorAll(".collapsible");
+
+  collapsibleSections.forEach((section) => {
+    section.addEventListener("click", function () {
+      this.classList.toggle("active");
+    });
+  });
+});
+
+    </script>
+
+
+
+
+
+
+
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <div class="cta-container">
+        <h1>Train your app<br>with Lobe</h1>
+        <a href="#" class="cta-button">Download</a>
+      </div>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMSCRFSOBYnxaJVU3uqyNK8ib5lcFu_TEQCKeLKj16S3xhFzhs" alt="Logo" width="70" height="50">
+                <p>A product by Microsoft.</p>
+                <p>All rights reserved.</p>
+                <p>© Microsoft 2021</p>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> About</b></a><br>
+                <a href="#">Download</a><br>
+                <a href="#">Overview</a><br>
+                <a href="#">Examples</a><br>
+                <a href="#">Blog</a><br>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> General</b></a><br>
+                <a href="#">Notice</a><br>
+                <a href="#">License</a><br>
+                <a href="#">Press Inquiry</a><br>
+                <a href="#">Press Images</a><br>
+            </div>
+            <div class="footer-section">
+                <a href="#" style="color: #333;"> <b> Resources</b></a><br>
+                <a href="#">Help</a><br>
+                <a href="#">Tour</a><br>
+                <a href="#">Contact</a><br>
+                <a href="#">Privacy</a><br>
+                </div>
+                <div class="footer-icons">
+                    <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToLaIf3gxJ8rzZhxz8av-tBXR_64pkpnehHuaW99khFVJkQKNC" alt="Chat" width="40" height="40"></a> 
+                    <a href="#"><img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRufMzL-SBwDZnbkzfLfKepVM_Lc4INCNpRK-iY87Seju8xsgA3" alt="Twitter" width="40" height="40"></a>
+                    <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKN-324bEYBS00AslITe4LucHXZoi_HMd2dWqm-BSV89F0ThIL" alt="YouTube" width="40" height="40"></a>
+                </div>
+        </div>
+    </footer>
+</body>
+</html>
